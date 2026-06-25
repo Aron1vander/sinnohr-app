@@ -40,6 +40,7 @@ return [
         'settings_users' => 'Pengguna',
         'custom_fields' => 'Field Kustom',
         'settings_general' => 'Pengaturan',
+        'worklog' => 'Worklog',
     ],
 
     'plugins' => [

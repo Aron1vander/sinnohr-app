@@ -40,6 +40,7 @@ return [
         'settings_users' => 'Users',
         'custom_fields' => 'Custom Fields',
         'settings_general' => 'Settings',
+        'worklog' => 'Worklog',
     ],
 
     'plugins' => [

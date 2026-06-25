@@ -49,7 +49,7 @@ class DatabaseSeeder extends Seeder
                 'job_title' => 'Software Engineer',
                 'phone' => '+62 812 9876 5432',
                 'employee_badge' => EmployeeBadgeEnum::Employee,
-                'password' => Hash::make('password'),
+                'password' => Hash::make('Password123!'),
                 'role' => RoleEnum::User,
                 'is_active' => true,
                 'is_deleted' => false,
