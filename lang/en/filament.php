@@ -28,6 +28,7 @@ return [
         'time_tracker_hub' => 'Timer',
         'time_tracker_timesheet' => 'Timesheet',
         'time_tracker_reports' => 'Reports',
+        'department_monitor' => 'Department Monitor',
         'time_tracker_projects' => 'Projects',
         'time_tracker_teams' => 'Teams',
         'time_tracker_project_team' => 'Project Team',

@@ -29,6 +29,7 @@ return [
         'time_tracker_hub' => 'Timer',
         'time_tracker_timesheet' => 'Timesheet',
         'time_tracker_reports' => 'Laporan',
+        'department_monitor' => 'Pemantau Departemen',
         'time_tracker_projects' => 'Proyek',
         'time_tracker_teams' => 'Tim',
         'time_tracker_project_team' => 'Tim Proyek',

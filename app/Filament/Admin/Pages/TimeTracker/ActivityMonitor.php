@@ -10,6 +10,7 @@ use App\Models\User;
 use Filament\Pages\Page;
 use Illuminate\Contracts\Support\Htmlable;
 use Livewire\WithPagination;
+use Filament\Actions\Action;
 
 class ActivityMonitor extends Page
 {
@@ -82,6 +83,21 @@ class ActivityMonitor extends Page
             $this->sortColumn = $column;
             $this->sortDirection = 'asc';
         }
+    }
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Action::make('export_csv')
+                ->label('Export Excel')
+                ->url(route('admin.time-tracker.reports.export', [
+                    'type' => 'activity_monitor',
+                    'selected_user_id' => $this->selectedUserId,
+                    'selected_department_id' => $this->selectedDepartmentId,
+                    'search' => $this->search,
+                ]))
+                ->openUrlInNewTab(),
+        ];
     }
 
     public function getUsers()

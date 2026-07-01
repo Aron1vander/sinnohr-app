@@ -83,7 +83,7 @@ class TimeTrackerReports extends Page
         return [
             'summary' => __('Summary'),
             'detailed' => __('Detailed'),
-            'weekly' => __('Weekly'),
+            'weekly' => __('Chart'),
         ];
     }
 }

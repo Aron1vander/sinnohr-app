@@ -18,8 +18,10 @@ use Filament\Pages\Page;
 use Illuminate\Contracts\Support\Htmlable;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Http\RedirectResponse;
 use Livewire\WithPagination;
 use UnitEnum;
+use Filament\Actions\Action;
 
 class ActivityTeam extends Page
 {
@@ -361,5 +363,21 @@ class ActivityTeam extends Page
 
         $entry->user->notify(new OvertimeApprovalStatusNotification($entry, $status));
         DatabaseNotificationsSent::dispatch($entry->user);
+    }
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Action::make('export_csv')
+                ->label('Export Excel')
+                ->url(route('admin.time-tracker.reports.export', array_filter([
+                    'type' => 'activity_team',
+                    'selected_team_id' => $this->selectedTeamId,
+                    'selected_user_id' => $this->selectedUserId,
+                    'search' => $this->search,
+                    'show_all_users' => $this->showAllUsers ? 1 : 0,
+                ], fn ($value) => $value !== null && $value !== '')))
+                ->openUrlInNewTab(),
+        ];
     }
 }
