@@ -12,7 +12,11 @@ use Illuminate\Contracts\Support\Htmlable;
 
 abstract class EditConfigurationEntry extends EditRecord
 {
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.employees.configurations.entries.edit.title', [
             'name' => $this->getRecord()->name,

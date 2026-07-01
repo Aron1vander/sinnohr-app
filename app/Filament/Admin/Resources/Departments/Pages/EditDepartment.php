@@ -15,7 +15,11 @@ class EditDepartment extends EditRecord
 {
     protected static string $resource = DepartmentResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.employees.departments.edit.title', ['name' => $this->getRecord()->name]);
     }

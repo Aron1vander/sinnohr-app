@@ -33,7 +33,11 @@ class ListRecruitmentApplicants extends ListRecords
         return parent::getTableQuery()?->with('jobPosition');
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.recruitments.applicants.title');
     }

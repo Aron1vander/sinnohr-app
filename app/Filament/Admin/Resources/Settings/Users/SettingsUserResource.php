@@ -7,8 +7,13 @@ namespace App\Filament\Admin\Resources\Settings\Users;
 use App\Filament\Admin\Resources\Settings\Users\Pages\CreateSettingsUser;
 use App\Filament\Admin\Resources\Settings\Users\Pages\EditSettingsUser;
 use App\Filament\Admin\Resources\Settings\Users\Pages\ListSettingsUsers;
+<<<<<<< HEAD
 use App\Filament\Admin\Resources\Users\Schemas\UserForm;
 use App\Filament\Admin\Resources\Settings\Users\Tables\SettingsUsersTable;
+=======
+use App\Filament\Admin\Resources\Settings\Users\Tables\SettingsUsersTable;
+use App\Filament\Admin\Resources\Users\Schemas\UserForm;
+>>>>>>> main
 use App\Models\User;
 use BackedEnum;
 use Filament\Resources\Resource;

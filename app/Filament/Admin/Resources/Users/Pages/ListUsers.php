@@ -16,7 +16,11 @@ class ListUsers extends ListRecords
 {
     protected static string $resource = UserResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.employees.title');
     }

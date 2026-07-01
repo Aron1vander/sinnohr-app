@@ -4,9 +4,15 @@ declare(strict_types=1);
 
 namespace Database\Seeders;
 
+<<<<<<< HEAD
 use App\Enums\EmployeeBadgeEnum;
 use App\Enums\RoleEnum;
 use App\Enums\ConfigurationEntryTypeEnum;
+=======
+use App\Enums\ConfigurationEntryTypeEnum;
+use App\Enums\EmployeeBadgeEnum;
+use App\Enums\RoleEnum;
+>>>>>>> main
 use App\Models\ActivityPlan;
 use App\Models\EmployeeConfigurationEntry;
 use App\Models\EmployeeSkill;
@@ -49,7 +55,11 @@ class DatabaseSeeder extends Seeder
                 'job_title' => 'Software Engineer',
                 'phone' => '+62 812 9876 5432',
                 'employee_badge' => EmployeeBadgeEnum::Employee,
+<<<<<<< HEAD
                 'password' => Hash::make('Password123!'),
+=======
+                'password' => Hash::make('password'),
+>>>>>>> main
                 'role' => RoleEnum::User,
                 'is_active' => true,
                 'is_deleted' => false,

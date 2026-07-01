@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace App\Filament\Admin\Navigation;
 
+<<<<<<< HEAD
+=======
+use App\Models\Team;
+>>>>>>> main
 use Filament\Support\Icons\Heroicon;
 
 final class AdminAppLauncher
@@ -16,6 +20,19 @@ final class AdminAppLauncher
     public static function items(): array
     {
         return once(function (): array {
+<<<<<<< HEAD
+=======
+            if (self::isPortal()) {
+                return self::portalItems();
+            }
+
+            if (auth()->user()?->isAdmin() === false) {
+                return [
+                    self::moduleItem('activity_team', 'filament.admin.pages.time-tracker.activity-team', Heroicon::OutlinedUsers, '#0d9488', '#2dd4bf'),
+                ];
+            }
+
+>>>>>>> main
             return [
                 self::moduleItem('dashboard', self::DASHBOARD_ROUTE, Heroicon::OutlinedHome, '#0070F2', '#FDB421'),
                 self::moduleItem('company_management', 'filament.admin.pages.company-management', Heroicon::OutlinedBuildingOffice2, '#2563eb', '#fbbf24'),
@@ -25,9 +42,15 @@ final class AdminAppLauncher
                 self::moduleItem('employee_management', 'filament.admin.pages.employee-management', Heroicon::OutlinedUsers, '#0070F2', '#22c55e'),
                 self::moduleItem('employees', 'filament.admin.resources.users.index', Heroicon::OutlinedUserGroup, '#0284c7', '#f59e0b'),
                 self::moduleItem('recruitments', 'filament.admin.resources.recruitments.applications.job-positions.index', Heroicon::OutlinedBriefcase, '#7c3aed', '#f472b6'),
+<<<<<<< HEAD
                 self::moduleItem('shift_management', 'filament.admin.pages.shift-management', Heroicon::OutlinedArrowsRightLeft, '#0891b2', '#a3e635'),
                 self::moduleItem('attendance_management', 'filament.admin.pages.attendance-management', Heroicon::OutlinedClock, '#0070F2', '#FDB421'),
                 self::moduleItem('worklog', 'filament.admin.pages.worklog', Heroicon::OutlinedClipboardDocumentList, '#8b5cf6', '#ddd6fe'),
+=======
+                self::moduleItem('time_tracker', 'filament.admin.pages.time-tracker', Heroicon::OutlinedPlay, '#0d9488', '#2dd4bf'),
+                self::moduleItem('shift_management', 'filament.admin.pages.shift-management', Heroicon::OutlinedArrowsRightLeft, '#0891b2', '#a3e635'),
+                self::moduleItem('attendance_management', 'filament.admin.pages.attendance-management', Heroicon::OutlinedClock, '#0070F2', '#FDB421'),
+>>>>>>> main
                 self::moduleItem('attendance', 'filament.admin.pages.attendance.my-attendance.dashboard', Heroicon::OutlinedClock, '#059669', '#fcd34d'),
                 self::moduleItem('team_meeting', 'filament.admin.pages.team-meeting', Heroicon::OutlinedCalendar, '#db2777', '#38bdf8'),
                 self::moduleItem('leave', 'filament.admin.pages.leave', Heroicon::OutlinedCalendarDays, '#ea580c', '#4ade80'),
@@ -46,9 +69,30 @@ final class AdminAppLauncher
     {
         return once(function (): array {
             $groupKey = self::resolveTabGroupKey();
+<<<<<<< HEAD
 
             $tabs = self::tabGroups()[$groupKey]['tabs'] ?? self::tabGroups()['dashboard']['tabs'];
 
+=======
+            $isPortal = self::isPortal();
+
+            if ($isPortal && $groupKey === 'time_tracker') {
+                return [
+                    self::tabItem('time_tracker_timesheet', 'filament.portal.pages.time-tracker.timesheet'),
+                    self::tabItem('activity_team', 'filament.portal.pages.time-tracker.activity-team'),
+                ];
+            }
+
+            $tabs = self::tabGroups()[$groupKey]['tabs'] ?? self::tabGroups()['dashboard']['tabs'];
+
+            if (auth()->user()?->isAdmin() === false && ! $isPortal) {
+                $tabs = array_values(array_filter(
+                    $tabs,
+                    fn (array $tab): bool => $tab[1] === 'filament.admin.pages.time-tracker.activity-team',
+                ));
+            }
+
+>>>>>>> main
             return array_map(
                 fn (array $tab): array => self::tabItem($tab[0], $tab[1]),
                 $tabs,
@@ -80,18 +124,56 @@ final class AdminAppLauncher
                     ['plugins', 'filament.admin.pages.plugins'],
                 ],
             ],
+<<<<<<< HEAD
+=======
+            'time_tracker' => [
+                'route_names' => [
+                    'filament.admin.pages.time-tracker',
+                    'filament.admin.pages.time-tracker.timesheet',
+                    'filament.admin.pages.time-tracker.overtime',
+                    'filament.admin.pages.time-tracker.project-team',
+                    'filament.admin.pages.time-tracker.reports',
+                    'filament.admin.resources.time-tracker.projects.index',
+                    'filament.admin.resources.time-tracker.teams.index',
+                    'filament.admin.pages.time-tracker.activity-monitor',
+                    'filament.admin.pages.time-tracker.activity-team',
+                    'filament.admin.pages.time-tracker.money-time',
+                    'filament.portal.pages.time-tracker.timesheet',
+                    'filament.portal.pages.time-tracker.activity-team',
+                ],
+                'tabs' => [
+                    ['time_tracker_hub', 'filament.admin.pages.time-tracker'],
+                    ['time_tracker_timesheet', 'filament.admin.pages.time-tracker.timesheet'],
+                    ['time_tracker_overtime', 'filament.admin.pages.time-tracker.overtime'],
+                    ['time_tracker_project_team', 'filament.admin.pages.time-tracker.project-team'],
+                    ['time_tracker_projects', 'filament.admin.resources.time-tracker.projects.index'],
+                    ['time_tracker_teams', 'filament.admin.resources.time-tracker.teams.index'],
+                    ['time_tracker_reports', 'filament.admin.pages.time-tracker.reports'],
+                    ['activity_monitor', 'filament.admin.pages.time-tracker.activity-monitor'],
+                    ['department_monitor', 'filament.admin.pages.time-tracker.department-monitor'],
+                    ['activity_team', 'filament.admin.pages.time-tracker.activity-team'],
+                    ['money_time', 'filament.admin.pages.time-tracker.money-time'],
+                ],
+            ],
+>>>>>>> main
             'time_attendance' => [
                 'route_names' => [
                     'filament.admin.pages.shift-management',
                     'filament.admin.pages.attendance-management',
                     'filament.admin.pages.team-meeting',
                     'filament.admin.pages.leave',
+<<<<<<< HEAD
                     'filament.admin.pages.worklog',
+=======
+>>>>>>> main
                 ],
                 'tabs' => [
                     ['shift_management', 'filament.admin.pages.shift-management'],
                     ['attendance_management', 'filament.admin.pages.attendance-management'],
+<<<<<<< HEAD
                     ['worklog', 'filament.admin.pages.worklog'],
+=======
+>>>>>>> main
                     ['team_meeting', 'filament.admin.pages.team-meeting'],
                     ['leave', 'filament.admin.pages.leave'],
                 ],
@@ -198,6 +280,10 @@ final class AdminAppLauncher
                 'recruitment' => __('filament.navigation.recruitments'),
                 'attendance' => __('filament.navigation.attendance'),
                 'time_attendance' => __('filament.navigation.attendance_management'),
+<<<<<<< HEAD
+=======
+                'time_tracker' => __('filament.navigation.time_tracker'),
+>>>>>>> main
                 'plugins' => __('filament.navigation.plugins'),
                 'settings' => __('filament.navigation.settings'),
                 default => null,
@@ -309,6 +395,42 @@ final class AdminAppLauncher
         return once(fn (): string => self::urlPath(self::currentUrl()));
     }
 
+<<<<<<< HEAD
+=======
+    private static function isPortal(): bool
+    {
+        $routeName = request()->route()?->getName();
+
+        return is_string($routeName) && str_starts_with($routeName, 'filament.portal.');
+    }
+
+    private static function portalItems(): array
+    {
+        $items = [
+            self::moduleItem('time_tracker_timesheet', 'filament.portal.pages.time-tracker.timesheet', Heroicon::OutlinedClock, '#0d9488', '#2dd4bf'),
+        ];
+
+        if (self::canAccessActivityTeam()) {
+            $items[] = self::moduleItem('activity_team', 'filament.portal.pages.time-tracker.activity-team', Heroicon::OutlinedUsers, '#10b981', '#6ee7b7');
+        }
+
+        return $items;
+    }
+
+    private static function canAccessActivityTeam(): bool
+    {
+        $user = auth()->user();
+
+        if (! $user?->isAdmin()) {
+            return Team::where('leader_id', $user->id)
+                ->where('leader_status', 'accepted')
+                ->exists();
+        }
+
+        return true;
+    }
+
+>>>>>>> main
     private static function currentUrl(): string
     {
         return once(fn (): string => url()->current());

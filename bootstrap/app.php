@@ -3,6 +3,10 @@
 declare(strict_types=1);
 
 use App\Console\WindowsSafeServeCommand;
+<<<<<<< HEAD
+=======
+use App\Http\Middleware\EnsureRole;
+>>>>>>> main
 use App\Http\Middleware\SetLocale;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Auth\AuthenticationException;
@@ -32,7 +36,11 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
 
         $middleware->alias([
+<<<<<<< HEAD
             'role' => \App\Http\Middleware\EnsureRole::class,
+=======
+            'role' => EnsureRole::class,
+>>>>>>> main
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
@@ -87,7 +95,11 @@ return Application::configure(basePath: dirname(__DIR__))
             ], $exception->getStatusCode());
         });
 
+<<<<<<< HEAD
         $exceptions->render(function (\Throwable $exception, Request $request) {
+=======
+        $exceptions->render(function (Throwable $exception, Request $request) {
+>>>>>>> main
             if (! $request->is('api/*') || config('app.debug')) {
                 return null;
             }

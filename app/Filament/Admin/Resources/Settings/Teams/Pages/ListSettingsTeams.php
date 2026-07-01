@@ -14,7 +14,11 @@ class ListSettingsTeams extends ListRecords
 {
     protected static string $resource = SettingsTeamResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.settings.teams.title');
     }

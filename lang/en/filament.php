@@ -16,11 +16,30 @@ return [
         'employee' => 'Employee',
         'employees' => 'Employees',
         'departments' => 'Departments',
+<<<<<<< HEAD
+=======
+        'activity_monitor' => 'Activity Monitor',
+        'activity_team' => 'Activity Team',
+        'money_time' => 'Money Time',
+>>>>>>> main
         'reportings' => 'Reportings',
         'configurations' => 'Configurations',
         'recruitment' => 'Recruitment',
         'recruitments' => 'Recruitments',
         'applications' => 'Applications',
+<<<<<<< HEAD
+=======
+        'time_tracker' => 'Time Tracker',
+        'time_tracker_hub' => 'Timer',
+        'time_tracker_timesheet' => 'Timesheet',
+        'time_tracker_reports' => 'Reports',
+        'department_monitor' => 'Department Monitor',
+        'time_tracker_projects' => 'Projects',
+        'time_tracker_teams' => 'Teams',
+        'time_tracker_project_team' => 'Project Team',
+        'overtime' => 'Overtime',
+        'time_tracker_overtime' => 'Overtime',
+>>>>>>> main
         'shift_management' => 'Shift Management',
         'attendance_management' => 'Attendance Management',
         'visit_attendance' => 'Visit Attendance',
@@ -40,7 +59,10 @@ return [
         'settings_users' => 'Users',
         'custom_fields' => 'Custom Fields',
         'settings_general' => 'Settings',
+<<<<<<< HEAD
         'worklog' => 'Worklog',
+=======
+>>>>>>> main
     ],
 
     'plugins' => [
@@ -61,6 +83,31 @@ return [
                 'name' => 'Employees',
                 'description' => 'Employee records, departments, and company structure.',
             ],
+<<<<<<< HEAD
+=======
+            'time_tracker' => [
+                'timesheet' => [
+                    'title' => 'Timesheet',
+                    'breadcrumb' => 'Timesheet',
+                    'placeholder' => 'Your weekly timesheet with time entries will appear here.',
+                ],
+                'reports' => [
+                    'title' => 'Reports',
+                    'breadcrumb' => 'Reports',
+                    'placeholder' => 'Time tracking reports and analytics will appear here.',
+                    'total_time' => 'Total time',
+                    'total_time_desc' => 'All time tracked',
+                    'top_project' => 'Top Project',
+                    'top_client' => 'Top Client',
+                    'no_data' => 'No data yet',
+                    'weekly_chart' => 'Weekly Time',
+                    'hours_label' => 'Hours',
+                    'top_activities' => 'Most tracked activities',
+                    'no_activities' => 'No activities tracked yet.',
+                ],
+            ],
+
+>>>>>>> main
             'attendance' => [
                 'name' => 'Attendance',
                 'description' => 'Check-in/out, shifts, and visit attendance tracking.',

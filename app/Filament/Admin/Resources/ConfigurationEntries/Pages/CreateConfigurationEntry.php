@@ -10,7 +10,11 @@ use Illuminate\Contracts\Support\Htmlable;
 
 abstract class CreateConfigurationEntry extends CreateRecord
 {
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         /** @var BaseConfigurationEntryResource $resource */
         $resource = static::getResource();

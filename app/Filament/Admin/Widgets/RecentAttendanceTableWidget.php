@@ -24,7 +24,11 @@ class RecentAttendanceTableWidget extends TableWidget
 
     protected ?string $pollingInterval = '15s';
 
+<<<<<<< HEAD
     protected int | string | array $columnSpan = 'full';
+=======
+    protected int|string|array $columnSpan = 'full';
+>>>>>>> main
 
     public function table(Table $table): Table
     {

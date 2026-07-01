@@ -7,6 +7,10 @@ namespace App\Filament\Admin\Resources\Users\Schemas;
 use App\Enums\EmployeeBadgeEnum;
 use App\Enums\RoleEnum;
 use App\Models\User;
+<<<<<<< HEAD
+=======
+use Filament\Forms\Components\Component;
+>>>>>>> main
 use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
@@ -161,7 +165,11 @@ class UserForm
     }
 
     /**
+<<<<<<< HEAD
      * @return list<\Filament\Forms\Components\Component>
+=======
+     * @return list<Component>
+>>>>>>> main
      */
     private static function primaryFields(): array
     {
@@ -196,7 +204,11 @@ class UserForm
     }
 
     /**
+<<<<<<< HEAD
      * @return list<\Filament\Forms\Components\Component>
+=======
+     * @return list<Component>
+>>>>>>> main
      */
     private static function organizationFields(): array
     {

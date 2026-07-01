@@ -38,7 +38,11 @@ class Dashboard extends BaseDashboard
         return __('filament.dashboard.navigation');
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.dashboard.title');
     }
@@ -82,7 +86,11 @@ class Dashboard extends BaseDashboard
     /**
      * @return int|array<string, int|null>
      */
+<<<<<<< HEAD
     public function getColumns(): int | array
+=======
+    public function getColumns(): int|array
+>>>>>>> main
     {
         return [
             'default' => 1,

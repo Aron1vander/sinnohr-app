@@ -14,7 +14,11 @@ class ListSettingsCompanies extends ListRecords
 {
     protected static string $resource = SettingsCompanyResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.settings.companies.title');
     }

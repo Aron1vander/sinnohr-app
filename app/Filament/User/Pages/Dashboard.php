@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Filament\User\Pages;
 
+<<<<<<< HEAD
 use Filament\Pages\Page;
 use Filament\Support\Icons\Heroicon;
 use Illuminate\Contracts\Support\Htmlable;
@@ -13,11 +14,22 @@ class Dashboard extends Page
     protected static ?string $slug = 'dashboard';
 
     protected static ?string $navigationLabel = null;
+=======
+use App\Filament\Admin\Widgets\AttendanceWidget;
+use Filament\Pages\Dashboard as BaseDashboard;
+use Filament\Support\Icons\Heroicon;
+use Illuminate\Contracts\Support\Htmlable;
+
+class Dashboard extends BaseDashboard
+{
+    protected static string|null|\BackedEnum $navigationIcon = Heroicon::OutlinedHome;
+>>>>>>> main
 
     protected static ?int $navigationSort = -10;
 
     protected static ?string $title = null;
 
+<<<<<<< HEAD
     protected static bool $shouldRegisterNavigation = false;
 
     protected string $view = 'filament.user.pages.dashboard';
@@ -28,10 +40,14 @@ class Dashboard extends Page
     }
 
     public function getBreadcrumb(): string | Htmlable
+=======
+    public static function getNavigationLabel(): string
+>>>>>>> main
     {
         return __('filament.dashboard.navigation');
     }
 
+<<<<<<< HEAD
     public function getSidebarItems(): array
     {
         return [
@@ -93,6 +109,24 @@ class Dashboard extends Page
         return [
             'sidebarItems' => $this->getSidebarItems(),
             'stats' => $this->getStats(),
+=======
+    public function getTitle(): string|Htmlable
+    {
+        return __('filament.dashboard.title');
+    }
+
+    public function getColumns(): int|array
+    {
+        return [
+            'default' => 1,
+        ];
+    }
+
+    public function getWidgets(): array
+    {
+        return [
+            AttendanceWidget::class,
+>>>>>>> main
         ];
     }
 }

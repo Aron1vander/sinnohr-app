@@ -1,11 +1,19 @@
 <?php
 
 declare(strict_types=1);
+<<<<<<< HEAD
+=======
+use App\Console\WindowsSafeServeCommand;
+>>>>>>> main
 
 /**
  * Router for PHP built-in server (Windows-safe, no stdout logging).
  *
+<<<<<<< HEAD
  * @see \App\Console\WindowsSafeServeCommand
+=======
+ * @see WindowsSafeServeCommand
+>>>>>>> main
  */
 $publicPath = getcwd();
 

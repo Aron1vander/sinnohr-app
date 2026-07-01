@@ -28,7 +28,11 @@ class AttendanceOverview extends Page
         ]);
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.attendance.overview.title');
     }

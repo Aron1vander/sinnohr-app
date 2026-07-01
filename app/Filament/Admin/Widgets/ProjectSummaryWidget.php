@@ -24,7 +24,11 @@ class ProjectSummaryWidget extends StatsOverviewWidget
 
     protected ?string $pollingInterval = '15s';
 
+<<<<<<< HEAD
     protected int | string | array $columnSpan = [
+=======
+    protected int|string|array $columnSpan = [
+>>>>>>> main
         'default' => 1,
         'md' => 2,
         'xl' => 'full',
@@ -33,7 +37,11 @@ class ProjectSummaryWidget extends StatsOverviewWidget
     /**
      * @var int | array<string, int|null>|null
      */
+<<<<<<< HEAD
     protected int | array | null $columns = [
+=======
+    protected int|array|null $columns = [
+>>>>>>> main
         'default' => 1,
         'sm' => 2,
     ];

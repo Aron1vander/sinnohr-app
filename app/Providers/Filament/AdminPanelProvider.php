@@ -16,11 +16,19 @@ use Filament\Support\Enums\Width;
 use Filament\View\PanelsRenderHook;
 use Illuminate\Contracts\View\View;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
+<<<<<<< HEAD
 use Illuminate\Support\HtmlString;
+=======
+>>>>>>> main
 use Illuminate\Cookie\Middleware\EncryptCookies;
 use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Routing\Middleware\SubstituteBindings;
 use Illuminate\Session\Middleware\StartSession;
+<<<<<<< HEAD
+=======
+use Illuminate\Support\Facades\Blade;
+use Illuminate\Support\HtmlString;
+>>>>>>> main
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 
 class AdminPanelProvider extends PanelProvider
@@ -39,6 +47,12 @@ class AdminPanelProvider extends PanelProvider
             ->colors([
                 'primary' => Color::Blue,
             ])
+<<<<<<< HEAD
+=======
+            /* 👇 BARIS SAKTI: Menyuruh Filament menggunakan file CSS kustom kita 👇 */
+            ->viteTheme('resources/css/filament/admin/theme.css')
+
+>>>>>>> main
             ->topNavigation()
             ->navigation(false)
             ->maxContentWidth(Width::Full)
@@ -62,13 +76,52 @@ class AdminPanelProvider extends PanelProvider
                     '<link rel="stylesheet" href="'.asset('css/filament/admin-layout.css').'" />'
                 ),
             )
+<<<<<<< HEAD
             ->navigationGroups([
                 'Employee & Company',
+=======
+            ->renderHook(
+                PanelsRenderHook::BODY_END,
+                fn (): string => Blade::render('@livewire(\'team-invitation-handler\')'),
+            )
+            ->renderHook(
+                PanelsRenderHook::BODY_END,
+                fn (): HtmlString => new HtmlString(
+                    <<<'HTML'
+<script>
+document.addEventListener('click', function(e) {
+    const title = e.target.closest('.fi-no-notification-title');
+    if (!title) return;
+    const ctn = title.closest('.fi-no-notification-read-ctn');
+    if (ctn) return;
+    const el = title.closest('[x-data]');
+    if (el && window.Alpine) {
+        window.Alpine.$data(el)?.markAsRead?.();
+    }
+});
+
+document.addEventListener('livewire:navigated', function() {
+    Livewire.on('reload-page', function() {
+        window.location.reload();
+    });
+});
+</script>
+HTML
+                ),
+            )
+            ->navigationGroups([
+                'Employee & Company',
+                'Time Tracker',
+>>>>>>> main
                 'Time & Attendance',
             ])
             ->discoverResources(in: app_path('Filament/Admin/Resources'), for: 'App\\Filament\\Admin\\Resources')
             ->discoverPages(in: app_path('Filament/Admin/Pages'), for: 'App\\Filament\\Admin\\Pages')
             ->discoverWidgets(in: app_path('Filament/Admin/Widgets'), for: 'App\\Filament\\Admin\\Widgets')
+<<<<<<< HEAD
+=======
+            ->discoverLivewireComponents(in: app_path('Livewire'), for: 'App\\Livewire')
+>>>>>>> main
             ->middleware([
                 EncryptCookies::class,
                 AddQueuedCookiesToResponse::class,

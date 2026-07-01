@@ -14,7 +14,11 @@ class ListRoles extends ListRecords
 {
     protected static string $resource = RoleResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.settings.roles.title');
     }

@@ -29,7 +29,11 @@ class Plugins extends Page
         return __('filament.plugins.navigation');
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.plugins.title');
     }

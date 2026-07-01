@@ -12,6 +12,10 @@ trait OnlyAdminCanViewWidget
     {
         $user = auth()->user();
 
+<<<<<<< HEAD
         return $user instanceof User && $user->isAdmin();
+=======
+        return $user instanceof User && ($user->isAdmin() || $user->isUser());
+>>>>>>> main
     }
 }

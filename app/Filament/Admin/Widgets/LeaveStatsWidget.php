@@ -24,12 +24,20 @@ class LeaveStatsWidget extends StatsOverviewWidget
 
     protected ?string $pollingInterval = '15s';
 
+<<<<<<< HEAD
     protected int | string | array $columnSpan = 'full';
+=======
+    protected int|string|array $columnSpan = 'full';
+>>>>>>> main
 
     /**
      * @var int | array<string, int|null>|null
      */
+<<<<<<< HEAD
     protected int | array | null $columns = [
+=======
+    protected int|array|null $columns = [
+>>>>>>> main
         'default' => 1,
         'sm' => 2,
         'lg' => 4,

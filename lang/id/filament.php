@@ -16,11 +16,31 @@ return [
         'employee' => 'Karyawan',
         'employees' => 'Karyawan',
         'departments' => 'Departemen',
+<<<<<<< HEAD
+=======
+        'activity_monitor' => 'Activity Monitor',
+        'activity_team' => 'Activity Team',
+        'money_time' => 'Money Time',
+>>>>>>> main
         'reportings' => 'Laporan',
         'configurations' => 'Konfigurasi',
         'recruitment' => 'Rekrutmen',
         'recruitments' => 'Rekrutmen',
         'applications' => 'Lamaran',
+<<<<<<< HEAD
+=======
+        'time_tracker' => 'Time Tracker',
+
+        'time_tracker_hub' => 'Timer',
+        'time_tracker_timesheet' => 'Timesheet',
+        'time_tracker_reports' => 'Laporan',
+        'department_monitor' => 'Pemantau Departemen',
+        'time_tracker_projects' => 'Proyek',
+        'time_tracker_teams' => 'Tim',
+        'time_tracker_project_team' => 'Tim Proyek',
+        'overtime' => 'Lembur',
+        'time_tracker_overtime' => 'Lembur',
+>>>>>>> main
         'shift_management' => 'Manajemen Shift',
         'attendance_management' => 'Manajemen Kehadiran',
         'visit_attendance' => 'Kehadiran Kunjungan',
@@ -40,7 +60,10 @@ return [
         'settings_users' => 'Pengguna',
         'custom_fields' => 'Field Kustom',
         'settings_general' => 'Pengaturan',
+<<<<<<< HEAD
         'worklog' => 'Worklog',
+=======
+>>>>>>> main
     ],
 
     'plugins' => [
@@ -61,6 +84,31 @@ return [
                 'name' => 'Karyawan',
                 'description' => 'Data karyawan, departemen, dan struktur perusahaan.',
             ],
+<<<<<<< HEAD
+=======
+            'time_tracker' => [
+                'timesheet' => [
+                    'title' => 'Timesheet',
+                    'breadcrumb' => 'Timesheet',
+                    'placeholder' => 'Timesheet mingguan dengan entri waktu akan muncul di sini.',
+                ],
+                'reports' => [
+                    'title' => 'Laporan',
+                    'breadcrumb' => 'Laporan',
+                    'placeholder' => 'Laporan pelacakan waktu dan analitik akan muncul di sini.',
+                    'total_time' => 'Total Waktu',
+                    'total_time_desc' => 'Semua waktu terlacak',
+                    'top_project' => 'Proyek Teratas',
+                    'top_client' => 'Klien Teratas',
+                    'no_data' => 'Belum ada data',
+                    'weekly_chart' => 'Waktu Mingguan',
+                    'hours_label' => 'Jam',
+                    'top_activities' => 'Aktivitas paling sering dilacak',
+                    'no_activities' => 'Belum ada aktivitas yang dilacak.',
+                ],
+            ],
+
+>>>>>>> main
             'attendance' => [
                 'name' => 'Kehadiran',
                 'description' => 'Check-in/out, shift, dan kunjungan lapangan.',

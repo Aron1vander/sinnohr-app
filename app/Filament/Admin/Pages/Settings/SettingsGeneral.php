@@ -27,7 +27,11 @@ class SettingsGeneral extends Page
         return __('filament.settings.general.navigation');
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.settings.general.title');
     }

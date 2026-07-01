@@ -35,7 +35,11 @@ class MyAttendanceAllocation extends Page
         ]);
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.attendance.my_attendance.allocation.title');
     }

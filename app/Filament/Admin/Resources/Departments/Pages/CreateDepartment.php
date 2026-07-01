@@ -16,7 +16,11 @@ class CreateDepartment extends CreateRecord
 
     protected static bool $canCreateAnother = true;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.employees.departments.create.title');
     }

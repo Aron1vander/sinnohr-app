@@ -20,7 +20,11 @@ class ProjectChartWidget extends ChartWidget
 
     protected ?string $pollingInterval = '15s';
 
+<<<<<<< HEAD
     protected int | string | array $columnSpan = [
+=======
+    protected int|string|array $columnSpan = [
+>>>>>>> main
         'default' => 1,
         'md' => 1,
         'xl' => 2,

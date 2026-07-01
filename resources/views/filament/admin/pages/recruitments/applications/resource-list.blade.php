@@ -8,4 +8,8 @@
             {{ $this->table }}
         </div>
     </div>
+<<<<<<< HEAD
 </x-filament-panels::page>
+=======
+</x-filament-panels::page>
+>>>>>>> main

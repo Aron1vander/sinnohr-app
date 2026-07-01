@@ -35,7 +35,11 @@ class ListActivityPlans extends ListRecords
         return parent::getTableQuery()?->with(['department', 'manager']);
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.employees.configurations.activity_plans.title');
     }

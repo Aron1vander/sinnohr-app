@@ -6,7 +6,22 @@
 
 @source '../../../../app/Filament/Admin/**/*';
 @source '../../../../resources/views/filament/admin/**/*';
+<<<<<<< HEAD
+=======
+/* Tambahkan baris di bawah ini agar Tailwind membaca file Livewire kita */
+@source '../../../../resources/views/livewire/**/*';
+@source '../../../../resources/views/livewire/**/**/*';
+
+>>>>>>> main
 
 .fi-body .fi-main {
     @apply w-full max-w-none px-4 md:px-6 lg:px-6;
 }
+<<<<<<< HEAD
+=======
+
+.fi-no-notification-read-ctn .fi-no-notification-title {
+    text-decoration: line-through !important;
+    color: #9ca3af !important;
+}
+>>>>>>> main

@@ -15,7 +15,11 @@ class EditActivityPlan extends EditRecord
 {
     protected static string $resource = ActivityPlanResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.employees.configurations.activity_plans.edit.title', [
             'name' => $this->getRecord()->name,

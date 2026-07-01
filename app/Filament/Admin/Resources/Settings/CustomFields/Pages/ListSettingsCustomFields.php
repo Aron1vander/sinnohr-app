@@ -14,7 +14,11 @@ class ListSettingsCustomFields extends ListRecords
 {
     protected static string $resource = SettingsCustomFieldResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.settings.custom_fields.title');
     }

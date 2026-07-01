@@ -28,7 +28,11 @@ abstract class ListConfigurationEntry extends ListRecords
         return array_merge(parent::getViewData(), $this->getConfigurationViewData());
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         /** @var BaseConfigurationEntryResource $resource */
         $resource = static::getResource();

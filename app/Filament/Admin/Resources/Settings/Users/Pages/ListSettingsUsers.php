@@ -14,7 +14,11 @@ class ListSettingsUsers extends ListRecords
 {
     protected static string $resource = SettingsUserResource::class;
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return __('filament.settings.users.title');
     }

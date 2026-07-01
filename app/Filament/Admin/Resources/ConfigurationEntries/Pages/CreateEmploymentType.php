@@ -10,4 +10,7 @@ class CreateEmploymentType extends CreateConfigurationEntry
 {
     protected static string $resource = EmploymentTypeResource::class;
 }
+<<<<<<< HEAD
 
+=======
+>>>>>>> main

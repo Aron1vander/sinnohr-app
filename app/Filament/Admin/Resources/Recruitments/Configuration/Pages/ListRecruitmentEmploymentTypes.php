@@ -30,7 +30,11 @@ class ListRecruitmentEmploymentTypes extends ListRecords
         return array_merge(parent::getViewData(), $this->getRecruitmentConfigurationViewData());
     }
 
+<<<<<<< HEAD
     public function getTitle(): string | Htmlable
+=======
+    public function getTitle(): string|Htmlable
+>>>>>>> main
     {
         return RecruitmentEmploymentTypeResource::entryType()->label();
     }
